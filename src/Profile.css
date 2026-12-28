@@ -1,3 +1,13 @@
 img{
     width:90px;
 }
+p{
+      font-family: 'Georgia', serif;
+    font-size: 20px;
+    color: #665448;
+    line-height: 1.8;
+    letter-spacing: 0.5px;
+    max-width: 450px;
+    margin-top: 20px;
+    font-weight: 400;
+}

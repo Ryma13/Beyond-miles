@@ -1,56 +1,56 @@
 .signContainer {
-    display: flex;
-    min-height: 600px;
-    background-color: white;
+  display: flex;
+  min-height: 600px;
+  background-color: white;
 }
 .signLeft {
-    width: 52%;
-    padding: 35px 55px;
+  width: 52%;
+  padding: 35px 55px;
 }
 .signLeft h2 {
-    font-size: 24px;
-    color: #B87955;
+  font-size: 24px;
+  color: #b87955;
 }
 .signLeft h1 {
-    font-size: 30px;
-    color: #292820;
-    margin-bottom: 10px;
+  font-size: 30px;
+  color: #292820;
+  margin-bottom: 10px;
 }
 
 .signLeft p {
-    color: #555;
-    line-height: 1.6;
+  color: #555;
+  line-height: 1.6;
 }
 
 .signLeft input {
-    display: block;
-    width: 100%;
-    padding: 18px 12px;
-    margin: 12px 0;
-    border: 1px solid #aaa;
-    border-radius: 12px;
-    font-size: 15px;
+  display: block;
+  width: 100%;
+  padding: 18px 12px;
+  margin: 12px 0;
+  border: 1px solid #aaa;
+  border-radius: 12px;
+  font-size: 15px;
 }
 
 .signLeft a {
-    color: #B87955;
-    text-decoration: none;
-    font-size: 14px;
+  color: #b87955;
+  text-decoration: none;
+  font-size: 14px;
 }
 .signButton {
-    width: 100%;
-    padding: 15px;
-    margin-top: 25px;
-    background-color: #B87955;
-    color: white;
-    border: none;
-    border-radius: 12px;
-    font-size: 16px;
-    cursor: pointer;
+  width: 100%;
+  padding: 15px;
+  margin-top: 25px;
+  background-color: #b87955;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
 }
 .or {
-    text-align: center;
-    margin: 15px 0;
+  text-align: center;
+  margin: 15px 0;
 }
 /* .googleButton {
     width: 100%;
@@ -62,44 +62,45 @@
     cursor: pointer;
 }*/
 .googleButton span {
-    color: #4285F4;
-    font-size: 20px;
-    font-weight: bold;
-    margin-right: 15px;
+  color: #4285f4;
+  font-size: 20px;
+  font-weight: bold;
+  margin-right: 15px;
 }
-.signup { 
-    margin-top: 30px;
+.signup {
+  margin-top: 30px;
 }
 .signRight {
-    width: 48%;
-    background-color: #F7F3EA;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    padding: 40px;
+  width: 48%;
+  background-color: #f7f3ea;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px;
 }
 
 .qrPlaceholder {
-    width: 190px;
-    height: 190px;
-    background: white;
-    border-radius: 15px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    color: #999;
-    margin-bottom: 20px;
+  width: 190px;
+  height: 190px;
+  background: white;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #999;
+  margin-bottom: 20px;
 }
 
 .signRight h3 {
-    font-size: 21px;
-    color: #292820;
+  font-size: 21px;
+  color: #292820;
 }
 
 .signRight p {
-    max-width: 330px;
-    line-height: 1.6;
-    color: #555;
+  max-width: 330px;
+  line-height: 1.6;
+  color: #555;
 }
+

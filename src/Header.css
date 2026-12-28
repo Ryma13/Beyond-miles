@@ -87,6 +87,9 @@ button {
     cursor: pointer;
     transition: 0.3s;
 }
+#btnExplore{
+    text-decoration: none;
+}
 button:hover {
     background-color:  #965D40;
     transform: translateY(-3px);
@@ -98,4 +101,7 @@ h3{
 }
 #profile{
     width:40px;
+}
+html {
+    scroll-behavior:smooth
 }

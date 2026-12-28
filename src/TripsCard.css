@@ -1,0 +1,30 @@
+h2{
+    text-align:center;
+    margin-top:90px;
+}
+.TripCon{
+    display: flex;
+    gap:20px;
+    margin: 30px;
+}
+.TripCard{
+    width:25%;
+    height:160px;
+    position:relative;
+    border-radius: 12px;
+    overflow: hidden;
+}
+.TripCard img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+.TripCard p{
+    position: absolute;
+    bottom: 0;
+    left: 10px;
+    color:white;
+    font-weight: bold;
+    text-shadow: 1px 1px 4px black;
+}

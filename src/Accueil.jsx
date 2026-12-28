@@ -1,10 +1,12 @@
+import './Header.css'
 export default function Accueil(){
     return(
      <>
     <div id='Accueil'>
     <img id='welPic1' src="welPic4.jpeg" alt="indosp" />
     <h2>The Perfect Place<br/> for the Perfect Séjour</h2>
-    <button >Explore Destinations </button>
+    <a  id='btnExplore' href='#explore'>
+    <button >Explore Destinations </button></a>
     </div>
     </>
     )
