@@ -7,10 +7,10 @@ export default function TripsCard({trips}){
         <div className="TripCon">
         {trips.map(trip=>{
             return(
-            <div className="TripCard" key={trip.name}>
-            <Link >
+            <div className="TripCard" key={trip.id}>
+            <Link to={`/Trip/${trip.id}`}>
             <img src={trip.img} alt="Indispo" />
-            <p>{trip.name}</p>
+            <p>{trip.name} </p>
             </Link>
             </div>
            ) 
