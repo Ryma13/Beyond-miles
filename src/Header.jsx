@@ -9,16 +9,16 @@ export default function Header(){
     <img  id='logo' src="logo.png" alt="" /></Link>
     <h3 >Beyond Miles</h3>
     <div className='navLinks'>
-      <a href="">About us </a>
-      <a href="">FAQ</a>
-      <a href="">Review </a>
+      <a href="#aboutUs">About us </a>
+      <a href='#FAQ'>FAQ</a>
+      <a href="#review">Review </a>
       <Link to='/Sign'>Sign in</Link>
       <Link to='/profile'>
       <img id='profile' src="./LoginImg.jpeg" alt="" />
       </Link>
      </div>
      </div>
-
+        
         </>
     )
 }

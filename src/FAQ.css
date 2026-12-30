@@ -1,0 +1,68 @@
+#faq {
+  display: flex;
+  gap: 40px;
+  border: 1px solid black;
+}
+.rightSide {
+  flex: 2;
+}
+.leftSide {
+  flex: 1;
+}
+
+.leftSide summary {
+  padding: 16px 30px;
+}
+
+.leftSide details p {
+  padding: 0 30px;
+}
+.leftSide summary::marker {
+  color: #800020;
+}
+#faq {
+  border: none;
+  max-width: 1000px;
+  margin: 80px auto;
+  font-family: Georgia, serif;
+  color: #2b211c;
+}
+
+.rightSide {
+  flex: 1;
+}
+.leftSide {
+  flex: 1.6;
+}
+
+.rightSide p {
+  font-style: italic;
+  color: #800020;
+}
+
+.rightSide h3 {
+  font-size: 32px;
+  font-weight: normal;
+}
+
+.rightSide img {
+  width: 90px;
+}
+
+.leftSide details {
+  border-bottom: 1px solid #cdbfae;
+}
+
+.leftSide summary {
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.leftSide details h3 {
+  padding: 0 30px;
+  font:
+    15px/1.6 Arial,
+    sans-serif;
+  color: #6b5d52;
+}
+

@@ -7,7 +7,6 @@ export default function SignIn({ user, SetUser }) {
   const [error, SetError] = useState("");
   const handleChange = (e) => {
     const { value, name } = e.target;
-
     SetUser((prev) => ({ ...prev, [name]: value }));
   };
   const handleSubmit = (e) => {

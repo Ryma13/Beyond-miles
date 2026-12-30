@@ -14,9 +14,9 @@
     border: 2px solid black;
 } */
 
-#Accueil:active {
+/* #Accueil:active {
     border: 2px solid black;
-}
+} */
 /* #welPic1{
     width:30px;
 } */
@@ -113,4 +113,10 @@ h3{
 }
 html {
     scroll-behavior:smooth
+}
+#links {
+  position: sticky;   
+  top: 0;             
+  z-index: 100;      
+  background: white;  
 }

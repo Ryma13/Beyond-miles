@@ -1,0 +1,112 @@
+.review {
+  display: flex;
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 20px;
+  background: #f6f1e7;
+  border-radius: 12px;
+  font-family: Georgia, serif;
+}
+
+.review .leftSide {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 24px;
+  color: white;
+  background:
+    linear-gradient(transparent, rgb(0 0 0 / 70%)),
+    url("/BB.jpeg") center / cover;
+}
+
+.review .rightSide {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 24px;
+  background: white;
+}
+
+.review fieldset {
+  border: none;
+  margin: 0;
+  padding: 0;
+}
+.review form {
+  display: grid;
+  gap: 8px;
+}
+
+.review input,
+.review select,
+.review textarea {
+  padding: 10px;
+  border: 1px solid #ddd;
+  font-family: inherit;
+}
+
+.review textarea {
+  height: 70px;
+}
+
+.review button {
+  padding: 12px;
+  background: #800020;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.review .error {
+  margin: 0;
+  color: #a5524a;
+}
+
+.reviewList {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-left: 16px;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.card {
+  flex: 1;
+  padding: 18px;
+  background: #fffdf8;
+  border-left: 4px solid #800020;
+}
+
+.card span {
+  color: #800020;
+}
+.card p {
+  margin: 8px 0;
+  font-style: italic;
+}
+
+.review .error {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  color: #a5524a;
+  font:
+    14px Arial,
+    sans-serif;
+}
+
+.review .error::before {
+  content: "!";
+  display: grid;
+  place-items: center;
+  width: 16px;
+  height: 16px;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+  font-size: 11px;
+}

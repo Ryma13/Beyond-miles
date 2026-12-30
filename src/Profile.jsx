@@ -8,7 +8,8 @@ export default function Profile({ user }) {
 
         ):
         (<>
-         <p>welcome {user.name}</p> <img src="LoginImg.jpeg" alt="indispo" />
+         <p>welcome {user.name}</p> 
+         {/* <img src="LoginImg.jpeg" alt="indispo" /> */}
           <p>Your email :{user.email}</p>
          </>
          )
