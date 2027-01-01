@@ -8,7 +8,7 @@ import TripsCard from "./TripsCard";
 import TripInfo from "./TripInfo";
 import FAQ from './FAQ';
 import AboutUs from "./aboutUs";
-import Review from './review.jsx'
+import Review from './review.jsx';
 export default function App() {
   const [user, SetUser] = useState({
     name: "",
@@ -276,9 +276,6 @@ export default function App() {
                <div id="review">
                 <Review />
               </div>
-              <div id="aboutUs">
-                <AboutUs />
-              </div>
             </>
           }
         ></Route>
@@ -289,6 +286,7 @@ export default function App() {
         <Route path="/profile" element={<Profile user={user} />}></Route>
         <Route path="/Trip/:id" element={<TripInfo trips={trips} />} />
       </Routes>
+      <AboutUs />
     </>
   );
 }

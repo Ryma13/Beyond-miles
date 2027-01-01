@@ -1,106 +1,72 @@
 .signContainer {
   display: flex;
-  min-height: 600px;
-  background-color: white;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
 }
+
 .signLeft {
-  width: 52%;
-  padding: 35px 55px;
-}
-.signLeft h2 {
-  font-size: 24px;
-  color: #b87955;
-}
-.signLeft h1 {
-  font-size: 30px;
-  color: #292820;
-  margin-bottom: 10px;
-}
-
-.signLeft p {
-  color: #555;
-  line-height: 1.6;
-}
-
-.signLeft input {
-  display: block;
   width: 100%;
-  padding: 18px 12px;
-  margin: 12px 0;
-  border: 1px solid #aaa;
-  border-radius: 12px;
-  font-size: 15px;
-}
-
-.signLeft a {
-  color:  #800020;
-  text-decoration: none;
-  font-size: 14px;
-}
-.signButton {
-  width: 100%;
-  padding: 15px;
-  margin-top: 25px;
-  background-color:  #800020;
-  color: white;
-  border: none;
-  border-radius: 12px;
-  font-size: 16px;
-  cursor: pointer;
-}
-.or {
+  max-width: 500px;
   text-align: center;
-  margin: 15px 0;
 }
-/* .googleButton {
-    width: 100%;
-    padding: 13px;
-    border: 1px solid #aaa;
-    border-radius: 12px;
-    background: white;
-    font-size: 16px;
-    cursor: pointer;
-}*/
-.googleButton span {
-  color: #4285f4;
-  font-size: 20px;
-  font-weight: bold;
-  margin-right: 15px;
+
+.signLeft h1 {
+  font-size: 40px;
+  margin-bottom: 32px;
 }
-.signup {
-  margin-top: 30px;
-}
-.signRight {
-  width: 48%;
-  background-color: #f7f3ea;
+
+.signLeft form {
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  padding: 40px;
+  gap: 18px;
 }
 
-.qrPlaceholder {
-  width: 190px;
-  height: 190px;
-  background: white;
-  border-radius: 15px;
+.signLeft input,
+.signButton,
+.googleButton {
+  padding: 18px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 18px;
+}
+
+.or,
+.error,
+.signup {
+  font-size: 16px;
+}
+.signLeft form input,
+.signLeft form .signButton,
+.signLeft form .googleButton {
+  width: 100%;
+  height: 56px;
+  margin: 0;
+  padding: 0 18px;
+  box-sizing: border-box;
+  border-radius: 10px;
+  font: 17px Arial, sans-serif;
+}
+
+.signLeft form .signButton {
+  border: 1px solid #800020;
+  background: #800020;
+  color: white;
+}
+
+.signLeft form .googleButton {
   display: flex;
   justify-content: center;
   align-items: center;
-  color: #999;
-  margin-bottom: 20px;
+  gap: 10px;
+  border: 1px solid #ccc;
+  background: white;
+  color: #222;
 }
 
-.signRight h3 {
-  font-size: 21px;
-  color: #292820;
+.signLeft form .googleButton span {
+  margin: 0;
 }
-
-.signRight p {
-  max-width: 330px;
-  line-height: 1.6;
-  color: #555;
-}
-

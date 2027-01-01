@@ -1,0 +1,30 @@
+.about {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 40px;
+  background: #171110;
+  color: #eee5d8;
+  border-top: 5px solid #800020;
+  font-family: Georgia, serif;
+}
+
+.about > div {
+  flex: 1;
+  min-width: 220px;
+}
+
+.about img { width: 80px; }
+
+.about a {
+  margin-right: 14px;
+  color: #e3a2ae;
+}
+/* .about p {
+  color: #d8cec2;
+  margin: 6px 0;
+}
+
+.about a {
+  color: #e3a2ae;
+} */

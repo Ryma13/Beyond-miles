@@ -24,7 +24,6 @@ export default function Faq() {
     <section className='rightSide' >
      <p>Frequently Asked Questions</p>
      <h3>Everything to know before your Morocco trip</h3>
-    
        </section>
        <section className='leftSide'>
       {faqs.map((faq) => (
